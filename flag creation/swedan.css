@@ -1,0 +1,41 @@
+body{
+    height: 100vh;
+    margin:0;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(4, 4, 4);
+}
+
+#flag{
+    background-color: blue ;
+    height: 200px;
+    width :300px;
+    position: relative;
+}
+
+.box{
+    background-color: yellow;
+    box-sizing: border-box;
+}
+
+.first{
+    height: 200px; 
+    width: 30px;
+}
+
+.first{
+    position: absolute;
+    left: 70px;
+}
+
+.second{
+    width: 300px;
+    height:30px; 
+    position: absolute;
+}
+
+.second{
+    display: flex;
+    top: 85px;
+}

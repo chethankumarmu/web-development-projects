@@ -1,0 +1,33 @@
+body{
+    height:100vh;
+    margin:0;
+    display:flex;
+    justify-content:center;
+    align-items: center;
+    background-color:black;
+}
+
+#flag{
+    background-color: red;
+    height: 200px;
+    width: 300px;
+    position: relative;
+}
+
+.box{
+    background-color: blue;
+    height: 80px;
+    width: 300px;
+    position: absolute;
+    top:60px;
+}
+
+.circle{
+    background-color: white;
+    height: 80px;
+    width: 80px;
+    border-radius: 50%;
+    position: absolute;
+    top: 60px;
+    left:110px;
+}
